@@ -1,0 +1,5 @@
+﻿Model,Varsayılan CV F1,Ayarlı CV F1,İyileşme
+Logistic Regression,0.8453,0.8453,0.0
+Decision Tree,0.8656,0.8717,0.0061
+Random Forest,0.9068,0.908,0.0012
+XGBoost,0.9123,0.9143,0.002
